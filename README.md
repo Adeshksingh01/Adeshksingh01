@@ -18,7 +18,7 @@
 
 ###
 
-![gif](avento.gif)
+<img align="right" height="250" src="avento.gif" />
 
 ###
 
